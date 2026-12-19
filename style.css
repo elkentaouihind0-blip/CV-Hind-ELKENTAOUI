@@ -1,0 +1,151 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    background-color: #e9e9e5;
+    font-family: Arial, sans-serif;
+    color: #303630;
+}
+
+.cv {
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    background-color: white;
+    display: grid;
+    grid-template-columns: 32% 68%;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.12);
+}
+
+.sidebar {
+    background-color: #354536;
+    color: white;
+    padding: 35px 25px;
+}
+
+.photo {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.photo img {
+    width: 155px;
+    height: 155px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #a8b99c;
+}
+
+.sidebar h1 {
+    font-size: 27px;
+    font-weight: normal;
+    text-align: center;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.poste {
+    text-align: center;
+    color: #c5d0b9;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.sidebar section {
+    margin-top: 30px;
+}
+
+.sidebar h2 {
+    font-size: 15px;
+    letter-spacing: 2px;
+    color: #c5d0a7;
+    border-bottom: 1px solid #a8b99c;
+    padding-bottom: 9px;
+    margin-bottom: 15px;
+}
+
+.sidebar p,
+.sidebar li {
+    font-size: 12px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.sidebar ul {
+    padding-left: 18px;
+}
+
+.sidebar a {
+    color: #d8e3ce;
+    text-decoration: none;
+}
+
+.content {
+    padding: 40px 35px;
+    background-color: #ffffff;
+}
+
+.content section {
+    margin-bottom: 32px;
+}
+
+.content h2 {
+    font-size: 19px;
+    letter-spacing: 2px;
+    color: #354536;
+    border-bottom: 2px solid #a8b99c;
+    padding-bottom: 10px;
+    margin-bottom: 22px;
+}
+
+.content h3 {
+    font-size: 14px;
+    color: #354536;
+    margin-bottom: 5px;
+    margin-top: 18px;
+}
+
+.content p {
+    font-size: 13px;
+    line-height: 1.7;
+    margin-top: 5px;
+    margin-bottom: 8px;
+}
+
+.date {
+    color: #82917d;
+    font-size: 12px !important;
+}
+
+.competences {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 20px;
+}
+
+.competences p {
+    background-color: #f0f3ed;
+    border-left: 4px solid #91a586;
+    padding: 10px;
+    margin: 0;
+}
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .cv {
+        grid-template-columns: 1fr;
+    }
+
+    .competences {
+        grid-template-columns: 1fr;
+    }
+
+}
